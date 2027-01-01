@@ -1,0 +1,38 @@
+{
+  "tasks": {
+    "bilibili": {
+      "enabled": true
+    },
+    "tieba_sign": {
+      "enabled": true
+    },
+    "ikuuu": {
+      "enabled": true,
+      "domains": [
+        "ikuuu.top",
+        "ikuuu.one",
+        "ikuuu.pw",
+        "ikuuu.me",
+        "ikuuu.dev",
+        "ikuuu.fyi"
+      ]
+    },
+    "tieba_like": {
+      "enabled": true,
+      "max_forums": 0,
+      "min_delay": 1.5,
+      "max_delay": 3.5,
+      "skip_pinned": true,
+      "skip_ad": true,
+      "rest_every": 20,
+      "rest_min": 15,
+      "rest_max": 30,
+      "cooldown_days": 7,
+      "blacklist": []
+    }
+  },
+  "jitter_minutes": 20,
+  "log_keep_days": 3,
+  "avoid_tieba_midnight": true,
+  "notify_on_success": true
+}

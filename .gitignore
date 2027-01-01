@@ -1,0 +1,24 @@
+# Credentials & local personal config (NEVER commit)
+cookies.json
+config.json
+
+# Runtime state, logs & locks
+state.json
+state.json.tmp
+logs/
+.checkin.lock
+
+# Python virtual environment & bytecode
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# macOS junk
+.DS_Store
+
+# Internal local notes / planning drafts
+改进任务书.md
+改进改动任务书*.md
+方案设计.md
+使用说明.md
