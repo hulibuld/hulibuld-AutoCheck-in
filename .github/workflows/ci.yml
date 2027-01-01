@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install requests
+      - name: Syntax check
+        run: python -m py_compile checkin.py bili.py tieba.py ikuuu.py tieba_like.py cookie_util.py http_client.py
+      - name: Run offline unit tests
+        run: python -m unittest discover -s tests -v
